@@ -1,0 +1,4 @@
+com\workflow\config\SecurityConfig.class
+com\workflow\config\WebSocketConfig.class
+com\workflow\WorkflowApplication.class
+com\workflow\config\DataSeeder.class
